@@ -6,7 +6,7 @@ In the case of the ArUco scripts for Augmented Reality, the aruco library is ins
 
 Take a look more deeply in each application:
 - [Chroma](./Chroma)
-- [ArUco scripts](./ArUco scripts)
+- [ArUco scripts](./ArUco-scripts)
 
 <!--Unfortunately, the ArUco scripts for Augmented Reality, based on binary markers recognition, is _significantly_ more difficult to implement in Python2, due to the fact that ArUco is included with Python3-->
 
