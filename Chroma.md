@@ -18,3 +18,6 @@ The script is supposed to remove the green color from the image. When running, y
 
 
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/images/chroma_screenshot_19.06.2019f.png" alt="Chroma" width="80%" ></p>
+
+
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/images/chroma_screenshot_19.06.2019g.png" alt="Chroma" width="80%" ></p>
