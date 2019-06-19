@@ -8,6 +8,6 @@ Take a look more deeply in each application:
 - [Chroma](./Chroma)
 - [ArUco scripts](./ArUco-scripts)
 
-<!--Unfortunately, the ArUco scripts for Augmented Reality, based on binary markers recognition, is _significantly_ more difficult to implement in Python2, due to the fact that ArUco is included with Python3-->
 
-https://raw.githubusercontent.com/javierre/ARcontent/master/images/chroma_screenshot_19.06.2019.png
+
+
