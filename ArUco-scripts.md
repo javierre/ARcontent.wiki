@@ -1,1 +1,2 @@
-...
+
+ArUco is a minimal library for Augmented Reality applications based on OpenCV, developed at University of Córdoba (SPAIN)[(more info here)](https://www.uco.es/investiga/grupos/ava/node/26) that has become quite popular for Augmented Reality applications (drawing an image where a binary marker is detected) but also for robotics POSE estimation due to the ability of ArUco to estimate the 3D position and orientation of detected markers in real world in camera coordinates.
