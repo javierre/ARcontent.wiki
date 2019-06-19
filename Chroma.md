@@ -1,4 +1,4 @@
-When running `python chroma_esa.py`, the script will start streaming the selected camera (0 for internal camera, 1 for usb-camera). You can connect any usb-camera, in my case I use a Logitech c270: 
+When running the code in your terminal or in a Python IDLE by: `python chroma_esa.py`, the script will start streaming the selected camera (0 for internal camera, 1 for usb-camera). You can connect any usb-camera, in my case I use a Logitech c270: 
 
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/images/logitech.jpg" alt="Logitech c270" width="80%" ></p>
 
