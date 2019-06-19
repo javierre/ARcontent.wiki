@@ -2,6 +2,7 @@ ArUco is a minimal library for Augmented Reality applications based on OpenCV, d
 
 The code requires a camera calibration to run properly. For this task you should print a calibration board [(like this one)](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/camera-calibration-checker-board_9x7.pdf) and run the script `python camera_calibration.py`, that will process the images that you _should_ have previously recorded 
 
-<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration.jpg" alt="Logitech c270" width="80%" ></p>
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration.jpg" alt="Calibration c270" width="80%" ></p>
 
 
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration2.jpg" alt="Calibration c270" width="80%" ></p>
