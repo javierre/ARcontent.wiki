@@ -2,6 +2,9 @@ When running `python chroma_esa.py`, the script will start streaming the selecte
 
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/images/logitech.jpg" alt="Logitech c270" width="80%" ></p>
 
+
+For the chroma effect, I use a 10€ piece of green fabric, [like this from Amazon](https://www.amazon.es/Andoer%C2%AE-Pantalla-Estudio-Fotograf%C3%ADa-soporte/dp/B00VLW1VE0/ref=sr_1_9?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=chroma&qid=1560967682&refinements=p_85%3A831314031&rnid=831276031&rps=1&s=gateway&sr=8-9), but in fact you can use any green piece of fabric, t-shirt, umbrella...
+
 The script is supposed to remove the green color from the image. When running, you can press +/- buttons to modify the green threshold to remove. Be careful, because even a yellow color may be removed with certain threshold...
 
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/images/chroma_screenshot_19.06.2019.png" alt="Chroma" width="80%" ></p>
@@ -24,3 +27,8 @@ The script is supposed to remove the green color from the image. When running, y
 
 
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/images/chroma_screenshot_19.06.2019g.png" alt="Chroma" width="80%" ></p>
+
+
+In this modified code, you can select different background images by pressing numbers from 0 to 9, but you can also use letters or move around the images in the folder by easily modifying the code.
+
+You can also edit the code and use `cap = cv2.VideoCapture('video.mp4')` to offline process a video and modify the background.
