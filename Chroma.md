@@ -33,6 +33,6 @@ In this modified code, you can select different background images by pressing nu
 
 You can also edit the code and use `cap = cv2.VideoCapture('video.mp4')` to offline process a video and modify the background.
 
-For the moment the code need background images at least with the same size as the camera (in this case 1280x960 or bigger).
+For the moment the code needs background images at least with the same size as the camera (in this case 1280x960 or bigger).
 
 The code and some background images are available [in this link.](../../ARcontent/tree/master/chroma)
