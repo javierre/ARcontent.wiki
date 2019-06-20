@@ -60,6 +60,16 @@ Several markers can be detected at the same time (being quite interesting for po
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/images/boardsaxes.png" alt="Markers" width="100%" ></p>
 
 
+To obtain the real 3D Pose of the marker, you must set **printmarker3dPOSE** to True (it is already by default):
+
+```
+if printmarker3dPOSE:
+     print("Marker "+str(ids[i][0])+" tvec: "+str(tvec[i])+" rvec: "+str(rvec[i]))
+```
+
+This POSE is given in camera coordinates:
+
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/images/cameraframe.png" alt="Camera frame" width="100%" ></p>
 
 
 
