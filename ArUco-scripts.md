@@ -7,7 +7,7 @@ The code requires a camera calibration to run properly. For this task you should
 * the checkerboard fills the entire field of view (Size calibration)
 * checkerboard tilted to the left, right, top and bottom (X,Y, and Size calibration) 
 
-More information about calibration in:
+More information about calibration in:<br>
 [OpenCV](https://docs.opencv.org/2.4/doc/tutorials/calib3d/camera_calibration/camera_calibration.html)<br>
 [ROS](http://wiki.ros.org/camera_calibration/Tutorials/StereoCalibration)
 
