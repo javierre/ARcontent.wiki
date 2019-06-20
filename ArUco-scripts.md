@@ -51,6 +51,18 @@ Some other parameters can be set in this file in xml.
 
 
 
+Several markers can be detected at the same time (being quite interesting for pose estimation and error correction):
+
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/images/board_.png" alt="Markers" width="100%" ></p>
+
+
+
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/images/boardaxews.png" alt="Markers" width="100%" ></p>
+
+
+
+
+
 [See code and files here](../tree/master/aruco)
 
 
