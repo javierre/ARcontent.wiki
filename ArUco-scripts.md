@@ -21,6 +21,12 @@ Detected corners
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration2.jpg" alt="Calibration c270" width="100%" ></p>
 
 
-When you have done the calibration you can finally test the ArUco Tracker: [See code and files here](../tree/master/aruco)
+When you have done the calibration you can finally test the ArUco Tracker: <br>
+`python aruco_tracker_esa.py` 
+
+and test to point with your camera to some ArUco markers. By default the chosen dictionary is **DICT_6X6_250**, you can generate markers online with this tool: **[http://chev.me/arucogen/](http://chev.me/arucogen/)**
+
+
+[See code and files here](../tree/master/aruco)
 
 
