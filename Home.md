@@ -6,7 +6,7 @@ In the case of the ArUco scripts for Augmented Reality, the aruco library is ins
 
 Take a look more deeply in each application:
 - [Chroma](./Chroma)
-<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/images/chroma_screenshot_19.06.2019f.png" alt="Chroma" width="80%" ></p>
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/images/chroma_screenshot_19.06.2019e.png" alt="Chroma" width="100%" ></p>
 
 
 - [ArUco scripts](./ArUco-scripts)
