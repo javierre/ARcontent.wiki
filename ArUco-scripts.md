@@ -1,6 +1,15 @@
 ArUco is a minimal library for Augmented Reality applications based on OpenCV, developed at University of Córdoba (SPAIN)[(more info here)](https://www.uco.es/investiga/grupos/ava/node/26) that has become quite popular for Augmented Reality applications (like drawing an image where a binary marker is detected) but also for robotics POSE estimation due to the ability of ArUco to estimate the 3D position and orientation of detected markers in real world in camera coordinates.
 
-The code requires a camera calibration to run properly. For this task you should print a calibration board [(like this one)](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/camera-calibration-checker-board_9x7.pdf) and run the script `python camera_calibration.py`, that will process the images that you _should_ have previously recorded 
+The code requires a camera calibration to run properly. For this task you should print a calibration board [(like this one)](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/camera-calibration-checker-board_9x7.pdf) and run the script `python camera_calibration.py`, that will process the images that you _should_ have previously recorded. To record these images, you can run `python savetofile.py` and press the space bar each time you want to save an image, and ESC to end. While recording images you must move the chessboard (or the camera) to cover all frame positions, so:
+* the checkerboard is detected at the left and right edges of the field of view (X calibration)
+* the checkerboard is detected at the top and bottom edges of the field of view (Y calibration)
+* the checkerboard is detected at various angles to the camera ("Skew")
+* the checkerboard fills the entire field of view (Size calibration)
+* checkerboard tilted to the left, right, top and bottom (X,Y, and Size calibration) 
+
+More information in:
+[OpenCV](https://docs.opencv.org/2.4/doc/tutorials/calib3d/camera_calibration/camera_calibration.html)
+[ROS](http://wiki.ros.org/camera_calibration/Tutorials/StereoCalibration)
 
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration.jpg" alt="Calibration c270" width="80%" ></p>
 
