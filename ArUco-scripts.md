@@ -12,7 +12,9 @@ More information about calibration in:<br>
 * [ROS](http://wiki.ros.org/camera_calibration/Tutorials/StereoCalibration)
 
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration.jpg" alt="Calibration c270" width="80%" ></p>
+Original images
 
 <br><br>
 
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration2.jpg" alt="Calibration c270" width="80%" ></p>
+Detected corners
