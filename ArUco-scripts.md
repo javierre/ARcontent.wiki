@@ -11,10 +11,11 @@ More information about calibration in:<br>
 * [OpenCV](https://docs.opencv.org/2.4/doc/tutorials/calib3d/camera_calibration/camera_calibration.html)<br>
 * [ROS](http://wiki.ros.org/camera_calibration/Tutorials/StereoCalibration)
 
-<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration.jpg" alt="Calibration c270" width="80%" ></p>
+<br>
 Original images
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration.jpg" alt="Calibration c270" width="80%" ></p>
+
 
 <br><br>
-
-<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration2.jpg" alt="Calibration c270" width="80%" ></p>
 Detected corners
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration2.jpg" alt="Calibration c270" width="80%" ></p>
