@@ -41,3 +41,6 @@ Some other parameters can be set in this file in xml.
 [See code and files here](../tree/master/aruco)
 
 
+These scripts are written in Python3.
+
+
