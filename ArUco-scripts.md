@@ -24,7 +24,13 @@ Detected corners
 When you have done the calibration you can finally test the ArUco Tracker: <br>
 `python aruco_tracker_esa.py` 
 
-and test to point with your camera to some ArUco markers. By default the chosen dictionary is **DICT_6X6_250**, you can generate markers online with this tool: **[http://chev.me/arucogen/](http://chev.me/arucogen/)**. You can edit the file items.xml to set the image to display when the chosen marker is detected:
+and test to point with your camera to some ArUco markers. By default the chosen dictionary is **DICT_6X6_250**, you can generate markers online with this tool: **[http://chev.me/arucogen/](http://chev.me/arucogen/)**. 
+
+
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/images/arucoboard.png" alt="Calibration c270" width="100%" ></p>
+
+
+You can edit the file items.xml to set the image to display when the chosen marker is detected:
 
 ```
 ...
@@ -36,6 +42,13 @@ and test to point with your camera to some ArUco markers. By default the chosen 
 ```
 
 Some other parameters can be set in this file in xml.
+
+
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/images/marker_axes.png" alt="Marker Axes" width="100%" ></p>
+
+
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/images/markerAR.png" alt="Marker AR" width="100%" ></p>
+
 
 
 [See code and files here](../tree/master/aruco)
