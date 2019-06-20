@@ -15,7 +15,7 @@ More information about calibration in:<br>
 Original images
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration.jpg" alt="Calibration c270" width="100%" ></p>
 
-
-<br><br>
+<br>
+<br>
 Detected corners
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration2.jpg" alt="Calibration c270" width="100%" ></p>
