@@ -7,8 +7,8 @@ The code requires a camera calibration to run properly. For this task you should
 * the checkerboard fills the entire field of view (Size calibration)
 * checkerboard tilted to the left, right, top and bottom (X,Y, and Size calibration) 
 
-More information in:
-[OpenCV](https://docs.opencv.org/2.4/doc/tutorials/calib3d/camera_calibration/camera_calibration.html)
+More information about calibration in:
+[OpenCV](https://docs.opencv.org/2.4/doc/tutorials/calib3d/camera_calibration/camera_calibration.html)<br>
 [ROS](http://wiki.ros.org/camera_calibration/Tutorials/StereoCalibration)
 
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/calib_images/calibration.jpg" alt="Calibration c270" width="80%" ></p>
