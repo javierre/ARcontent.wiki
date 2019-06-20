@@ -24,7 +24,18 @@ Detected corners
 When you have done the calibration you can finally test the ArUco Tracker: <br>
 `python aruco_tracker_esa.py` 
 
-and test to point with your camera to some ArUco markers. By default the chosen dictionary is **DICT_6X6_250**, you can generate markers online with this tool: **[http://chev.me/arucogen/](http://chev.me/arucogen/)**
+and test to point with your camera to some ArUco markers. By default the chosen dictionary is **DICT_6X6_250**, you can generate markers online with this tool: **[http://chev.me/arucogen/](http://chev.me/arucogen/)**. You can edit the file items.xml to set the image to display when the chosen marker is detected:
+
+```
+...
+
+<marker name="4" markerid="4" file="scale-solar-system-for-23x35-poster-labeled.jpg"  scale="3">marker</marker>
+<marker name="0" markerid="0" file="BGR" color="(255, 0, 0)"  scale="">marker</marker>
+      
+...
+```
+
+Some other parameters can be set in this file in xml.
 
 
 [See code and files here](../tree/master/aruco)
