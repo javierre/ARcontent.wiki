@@ -41,6 +41,6 @@ Some other parameters can be set in this file in xml.
 [See code and files here](../tree/master/aruco)
 
 
-These scripts are written in Python3.
+These scripts are written in Python3. You need to specify the markers size, by default is: `markerssize = 0.10 # meters by default`.
 
 
