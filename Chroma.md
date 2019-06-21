@@ -36,3 +36,8 @@ You can also edit the code and use `cap = cv2.VideoCapture('video.mp4')` to offl
 For the moment the code needs background images at least with the same size as the camera (in this case 1280x960 or bigger).
 
 The code and some background images are available [in this link.](../../ARcontent/tree/master/chroma)
+
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/chroma/esa/chroma_original.png" alt="Chroma Original" width="80%" ></p>
+
+
+<p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent//master/chroma/esa/chroma_mars.png" alt="Chroma Mars" width="80%" ></p>
