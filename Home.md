@@ -13,5 +13,11 @@ Take a look more deeply in each application:
 <p align="center"><img align="center" src="https://raw.githubusercontent.com/javierre/ARcontent/master/aruco/images/markerAR.png" alt="Marker AR" width="70%" ></p>
 
 
+- BoW Place Recognition (coming soon...)
+
+
+
+
+
 
 
