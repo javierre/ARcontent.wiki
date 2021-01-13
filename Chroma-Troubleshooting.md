@@ -1,5 +1,11 @@
 The code has some auto-diagnosis alerts, in case of error you must verify:
 
+# 0. Correct camera/video:
+
+Remember that internal camera is referenced as 0 and external camera as 1 (must be plugged):
+> `cap = cv2.VideoCapture(0)`
+
+
 # 1. Libraries are installed:
 
 After executing the code it says that a library is missing.
