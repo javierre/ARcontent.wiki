@@ -7,7 +7,7 @@ To select the mode you must modify the line:
 > `#select mode: image video or camera`
 > `mode="camera"`
 
-1. Live camera execution (no audio recorded)
+# 1. Live camera execution (no audio recorded)
 > `mode="camera"`
 
 ![](https://github.com/javierre/ARcontent/blob/master/images/esashow_.jpeg)
@@ -17,7 +17,9 @@ With both options: internal or usb-camera:
 
 In this option a new window will appear with live camera.
 
-2. Offline video processing
+
+
+# 2. Offline video processing
 > `mode="video"`
 
 With the corresponding file:
@@ -28,7 +30,9 @@ And output:
 
 The processed video will appear and saved in your disk 
 
-3. Static image processing
+
+
+# 3. Static image processing
 > `mode="image"`
 
 ![](https://github.com/javierre/ARcontent/blob/master/images/chroma_test.png)
